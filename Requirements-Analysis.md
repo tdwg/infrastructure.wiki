@@ -1,7 +1,10 @@
 # System and Functional Requirements 
 
-## Scope
-Complete TDWG collaboration infrastructure, not just the website
+#### _Scope:_ 
+
+_I think this analysis should cover the complete TDWG collaboration infrastructure, not just the website, because which function goes on which platform is determined by the particular technologies/services chosen for implementation._  
+
+_I realize this first pass is backwards (listing functions by old/existing platform), but it's convenient for getting functions listed._
 
 ## Primary tools from TDWG Infrastructure Project (TIP)
 
@@ -11,11 +14,12 @@ Complete TDWG collaboration infrastructure, not just the website
 * Interest and Task Group -- relatively static content: 
   * charters - official docs reviewed and approved by Exec and TAG to guarantee coordination across groups.
   * Any other documentation and direction to other resources (mailing list, wiki) 
-* Membership  
+* Membership -- including online payments
   * registered users  
   * individual members  
   * institutional members 
   * management of institutional accounts (affiliated users: primary with control, as communication backup)  
+  * conference discount codes (done as one `MBR[0-9]{5}`, which isn't very helpful. It would support accounting/reporting better to do them with flexible prefix code, e.g., InstMbr, IndivMbr, Stud, LOC, PrgCmt, Exec, InvSpkr)
 
 ### Document review and publishing pipeline -- Open Journal System (OJS)
 Used for:
