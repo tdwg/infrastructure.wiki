@@ -8,7 +8,9 @@ Complete TDWG collaboration infrastructure, not just the website
 ### Web site - CMS (Typo3)
 * Primary site for TDWG community (domain); provides direction to all resources and activities
 * Granular access -- admin, author, registered user, anonymous user  
-* 
+* Interest and Task Group -- relatively static content: 
+  * charters - official docs reviewed and approved by Exec and TAG to guarantee coordination across groups.
+  * Any other documentation and direction to other resources (mailing list, wiki) 
 * Membership  
   * registered users  
   * individual members  
@@ -23,11 +25,11 @@ Used for:
 * reaching all "subscribers" via Newsletter and Announcements (two checkbox option-attributes of user accnt)
 
 ### Wiki
-Collaborative Editing of Content 
+Collaborative Editing of Content  
 Wiki space for each Interest/Task Group 
 
-### Mailing Lists for 
-* Announcements  
+### Mailing Lists (Mailman)
+* Announcements - by explicit subscription  
 * Discussion - Originally envisioned as one per Interest/Task Group, but later merged (mostly) into:  
   * Technical Architecture issues  
   * Content 
