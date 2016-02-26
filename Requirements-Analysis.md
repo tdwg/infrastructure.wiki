@@ -29,8 +29,8 @@ Used for:
 * Reaching all "subscribers" via Newsletter and Announcements (two checkbox option-attributes of user accnt)
 
 ### Wiki
-Collaborative Editing of Content  
-Wiki space for each Interest/Task Group 
+Collaborative editing of content (not simultaneously)  
+Wiki space for each Interest/Task Group  
 
 ### Mailing Lists (Mailman)
 * Announcements - by explicit subscription  
