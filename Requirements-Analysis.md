@@ -20,9 +20,9 @@ Complete TDWG collaboration infrastructure, not just the website
 ### Document review and publishing pipeline -- Open Journal System (OJS)
 Used for:
 * Interest and Task Group Charters
-* Standards
+* Standards:  worked for solicited expert review, but didn't work for open comments.  Still need a good solution for that.
 * Conference abstracts
-* reaching all "subscribers" via Newsletter and Announcements (two checkbox option-attributes of user accnt)
+* Reaching all "subscribers" via Newsletter and Announcements (two checkbox option-attributes of user accnt)
 
 ### Wiki
 Collaborative Editing of Content  
